@@ -1,5 +1,10 @@
 # Serilog.Formatting.Compact [![Build status](https://ci.appveyor.com/api/projects/status/ch5il2airviylofn?svg=true)](https://ci.appveyor.com/project/serilog/serilog-formatting-compact) [![NuGet](https://img.shields.io/nuget/v/Serilog.Formatting.Compact.svg)](https://nuget.org/packages/Serilog.Formatting.Compact)
 
+> [!IMPORTANT]
+> _Serilog.Formatting.Compact_ development has moved. This core part of the Serilog ecosystem is now maintained in `serilog/serilog`.
+>
+> [Jump to the source code and updated README here.](https://github.com/serilog/serilog/tree/main/src/Serilog.Formatting.Compact/README.md)
+
 A simple, compact JSON-based event format for Serilog. `CompactJsonFormatter` significantly reduces the byte count of small log events when compared with Serilog's default `JsonFormatter`, while remaining human-readable. It achieves this through shorter built-in property names, a leaner format, and by excluding redundant information.
 
 ### Sample
